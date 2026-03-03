@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: qr-service
+    runtime: python
+    rootDir: qr-service
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    plan: free
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://your-vercel-app.vercel.app
